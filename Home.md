@@ -13,6 +13,9 @@ FlowBoard es una plataforma web que permite a micro-equipos organizar sus proyec
 ### Antecedentes
 Herramientas como Trello o Jira han permitido a los equipos colaborar en la gestión de tareas y proyectos. Sin embargo, presentan limitaciones para equipos pequeños o personas independientes que necesitan trabajar de manera más directa, ágil y en tiempo real. Estas plataformas a menudo no incluyen funciones como planificación colaborativa, presencia de usuarios activos o módulos integrados para daily stand-ups.
 
+![image](https://github.com/user-attachments/assets/f3f653bc-5166-4c5a-a280-6244a4fabfe7)
+![image](https://github.com/user-attachments/assets/79833876-3716-49f4-8737-8c25d95e2f20)
+
 ### Problema que se resuelve
 Equipos pequeños (estudiantes, startups, freelancers) carecen de herramientas centradas en su escala de trabajo y que ofrezcan una experiencia de colaboración profunda. FlowBoard busca:
 
