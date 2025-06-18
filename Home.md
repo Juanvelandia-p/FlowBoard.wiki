@@ -1,4 +1,5 @@
 # FlowBoard: Plataforma ágil de colaboración en tiempo real para micro-equipos
+![image](https://github.com/user-attachments/assets/8a7a9087-df52-40f6-b49c-f2848f92481b)
 
 ## Autor
 Sebastián Velandia
