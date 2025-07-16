@@ -5,7 +5,7 @@
 Sebastián Velandia
 
 ## Resumen
-FlowBoard es una plataforma web de colaboración ágil en tiempo real diseñada para múltiples equipos que trabajan de manera simultánea pero en contextos independientes. La aplicación permite organizar tareas con metodologías ágiles (Scrum o Kanban), coordinar reuniones diarias (Daily Stand-Ups), editar tarjetas en tiempo real y facilitar la comunicación directa mediante chats por tarea. Su enfoque está en contextos como grupos académicos, hackatones o comunidades de práctica, donde más de 10 usuarios pueden trabajar colaborativamente, de forma organizada y sin la complejidad de plataformas corporativas
+FlowBoard es una plataforma web de colaboración ágil en tiempo real diseñada para múltiples equipos que trabajan de manera simultánea pero en contextos independientes. La aplicación permite organizar tareas con metodologías ágiles (Scrum ), coordinar reuniones diarias (Daily Stand-Ups), editar tarjetas en tiempo real y facilitar la comunicación directa mediante chats por tarea. Su enfoque está en contextos como grupos académicos, hackatones o comunidades de práctica, donde más de 10 usuarios pueden trabajar colaborativamente, de forma organizada y sin la complejidad de plataformas corporativas
 
 ---
 
