@@ -92,7 +92,7 @@ El sistema se encuentra desplegado en un entorno completamente en la nube, aprov
 
 Esta infraestructura modular y basada en servicios gestionados permite al sistema escalar de forma eficiente, reducir la carga operativa y garantizar altos niveles de disponibilidad, seguridad y rendimiento.
 
-<img width="2413" height="537" alt="Infraestructure" src="https://github.com/user-attachments/assets/ff1d96a2-b119-431d-a3f0-5a57a8d45acb" />
+<img width="2413" height="989" alt="Infraestructure (1)" src="https://github.com/user-attachments/assets/d0075924-e89d-4b79-a490-8088c8b526a3" />
 
 # Diagrama de clases
 ![1](https://github.com/user-attachments/assets/df99eda3-5c9c-4072-894b-966cf0e0c8ba)
