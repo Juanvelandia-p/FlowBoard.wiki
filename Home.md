@@ -56,6 +56,28 @@ Frontend (React)
 
 Autenticación: JWT
 
+
+
+## ✅ Requisitos de calidad
+
+### Seguridad
+- **Autenticación JWT**: Todas las operaciones protegidas requieren un token válido.
+- **Roles y permisos**: Acceso restringido por rol (miembro, líder, observador, admin).
+- **CORS configurado**: Solo el frontend autorizado puede consumir la API.
+- **Protección de datos**: Contraseñas encriptadas, datos sensibles en tránsito protegidos (HTTPS).
+- **Validación de entrada**: Entradas validadas y sanitizadas en backend y frontend.
+
+---
+
+### Alta disponibilidad
+- **Despliegue en Azure**:
+  - Backend con **Azure App Service**
+  - Frontend con **Azure Static Web Apps**
+- **Base de datos gestionada**: Azure Cosmos DB (MongoDB API)
+  - Replicación y respaldo automático
+- **Balanceo de carga**: Azure App Service puede escalar horizontalmente bajo demanda.
+- **Monitoreo y alertas**: Azure Application Insights para seguimiento de salud y errores.
+- **Despliegue sin downtime**: Actualizaciones continuas sin afectar la disponibilidad del servicio.
 ## Historias de Usuario
 
 ---
