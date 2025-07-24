@@ -142,15 +142,4 @@ Autenticación: JWT
 - Los mensajes deben ser persistentes y accesibles para todos los miembros del equipo.
 - El sistema debe notificar sobre nuevos mensajes mientras se está en línea.
 
----
-
-### Historia 6: Observador global  
-**Como** administrador del sistema  
-**Quiero** ver métricas de uso por equipo, usuario y proyecto  
-**Para** monitorear el desempeño general
-
-**Criterios de aceptación:**
-- Debe existir un dashboard que muestre tareas creadas, cerradas y participación en dailies.
-- El administrador debe poder acceder como observador a los tableros de todos los equipos.
-- Las estadísticas deben poder filtrarse por equipo, usuario y fechas específicas.
 
